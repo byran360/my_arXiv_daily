@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.05
+## Updated on 2026.12.06
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Staic Manipulation
@@ -20,12 +20,12 @@ layout: default
 |**2026-12-01**|**DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification**|Ruitong Tian et.al.|[2612.01407](https://arxiv.org/abs/2612.01407)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-12-01**|**3D Manipulation Sketches Make Robot Data Generation Controllable**|Yangtao Chen et.al.|[2612.01057](https://arxiv.org/abs/2612.01057)|**[link](https://github.com/longxiang-ai/awesome-video-diffusions)**|
 |**2026-12-01**|**Bounded Reflexes Below the Policy: Robust Grasping with Less Motor Heat**|Zhaohui Yang et.al.|[2612.00981](https://arxiv.org/abs/2612.00981)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
-|**2026-12-01**|**DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation**|Yuheng Zhao et.al.|[2612.00916](https://arxiv.org/abs/2612.00916)|**[link](https://github.com/chang-xinhai/Awesome-Dexterous-Manipulation)**|
+|**2026-12-01**|**DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation**|Yuheng Zhao et.al.|[2612.00916](https://arxiv.org/abs/2612.00916)|null|
 |**2026-12-01**|**Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation**|Mohsen Kaboli et.al.|[2612.00636](https://arxiv.org/abs/2612.00636)|null|
 |**2026-11-30**|**Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence**|Mohsen Kaboli et.al.|[2612.00432](https://arxiv.org/abs/2612.00432)|null|
 |**2026-12-01**|**RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement**|Xueyi Liu et.al.|[2611.41908](https://arxiv.org/abs/2611.41908)|null|
-|**2026-11-30**|**ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions**|Tzu-Yuan Huang et.al.|[2611.41794](https://arxiv.org/abs/2611.41794)|null|
-|**2026-11-30**|**GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos**|Angyuan Ma et.al.|[2611.40739](https://arxiv.org/abs/2611.40739)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
+|**2026-11-30**|**ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions**|Tzu-Yuan Huang et.al.|[2611.41794](https://arxiv.org/abs/2611.41794)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
+|**2026-11-30**|**GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos**|Angyuan Ma et.al.|[2611.40739](https://arxiv.org/abs/2611.40739)|**[link](https://github.com/open-gigaai/giga-world-policy)**|
 |**2026-11-30**|**Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations**|Hanxiao Jiang et.al.|[2611.40331](https://arxiv.org/abs/2611.40331)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-11-29**|**DexHOI: A Dataset of High-Speed Hand-Object Interactions for Understanding and Learning Dexterous Manipulation**|Leiyao Cui et.al.|[2611.39826](https://arxiv.org/abs/2611.39826)|**[link](https://huggingface.co/datasets/Leiyao-Cui/DexHOI)**|
 |**2026-11-29**|**Brick But Agile: A Compact, Modular Anthropomorphic LEGO Dexterous Hand for Education and Research**|Renjun Gao et.al.|[2611.39594](https://arxiv.org/abs/2611.39594)|**[link](https://github.com/hu-zlatan/embodied-ai-radar)**|
@@ -126,12 +126,12 @@ layout: default
 |**2026-12-02**|**Rethinking Active Perception with Passive VLMs**|Sangoh Lee et.al.|[2612.03306](https://arxiv.org/abs/2612.03306)|**[link](https://github.com/luohongk/Embodied-AI-Daily)**|
 |**2026-12-02**|**Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation**|Mengfan Liu et.al.|[2612.03218](https://arxiv.org/abs/2612.03218)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 |**2026-12-02**|**ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation**|Aathman Tharmasanthiran et.al.|[2612.02981](https://arxiv.org/abs/2612.02981)|**[link](https://github.com/Ed1sonChen/DailyArxiv)**|
-|**2026-12-01**|**GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots**|Egor Cherepanov et.al.|[2612.02290](https://arxiv.org/abs/2612.02290)|**[link](https://github.com/YanjieZe/awesome-agentic-robotics)**|
-|**2026-12-01**|**How Should Robots Act? Evaluating Preference-Aligned Mobile Manipulation**|Xinshuai Song et.al.|[2612.02116](https://arxiv.org/abs/2612.02116)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
+|**2026-12-01**|**GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots**|Egor Cherepanov et.al.|[2612.02290](https://arxiv.org/abs/2612.02290)|null|
+|**2026-12-01**|**How Should Robots Act? Evaluating Preference-Aligned Mobile Manipulation**|Xinshuai Song et.al.|[2612.02116](https://arxiv.org/abs/2612.02116)|null|
 |**2026-12-01**|**SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching**|Guoying Sun et.al.|[2612.00997](https://arxiv.org/abs/2612.00997)|null|
 |**2026-12-01**|**Mixture of Policies: Routing Generalist, Specialist, and Self-Improving Policies for BEHAVIOR-1K 2026**|Wei Han et.al.|[2612.00939](https://arxiv.org/abs/2612.00939)|null|
-|**2026-12-01**|**FLINT: Finite-Time Heat-Flow Integration for Nonconvex Trajectory Optimization**|Ram Vasudevan et.al.|[2612.00757](https://arxiv.org/abs/2612.00757)|null|
-|**2026-12-01**|**Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments**|Lixuan He et.al.|[2612.00657](https://arxiv.org/abs/2612.00657)|null|
+|**2026-12-01**|**FLINT: Finite-Time Heat-Flow Integration for Nonconvex Trajectory Optimization**|Ram Vasudevan et.al.|[2612.00757](https://arxiv.org/abs/2612.00757)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
+|**2026-12-01**|**Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments**|Lixuan He et.al.|[2612.00657](https://arxiv.org/abs/2612.00657)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
 |**2026-11-30**|**RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation**|Kun Song et.al.|[2611.41658](https://arxiv.org/abs/2611.41658)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 |**2026-11-30**|**MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation**|Georgii Volovikov et.al.|[2611.41642](https://arxiv.org/abs/2611.41642)|**[link](https://github.com/Vincentqyw/cv-arxiv-daily)**|
 |**2026-11-30**|**CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation**|Pianran Huang et.al.|[2611.40563](https://arxiv.org/abs/2611.40563)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
@@ -139,7 +139,7 @@ layout: default
 |**2026-11-30**|**WorldAug: Augmenting Robot Demonstrations through Physical-World Randomization and Controlled Perturbations**|Imran Kabir et.al.|[2611.40282](https://arxiv.org/abs/2611.40282)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
 |**2026-11-29**|**A Reach-to-Push Curriculum for Learning Non-Prehensile Loco-Manipulation Across Object Families**|Ebasa Temesgen et.al.|[2611.39775](https://arxiv.org/abs/2611.39775)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-11-29**|**GUIDER 2.0: Switch-Aware Human Intent Inference for Mobile Manipulation**|Cesar Alan Contreras et.al.|[2611.39597](https://arxiv.org/abs/2611.39597)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
-|**2026-11-30**|**MoMa-MO: LLM-Guided Mobile Manipulation Among Movable Obstacles with Attribute-Grounded Obstacle Memory**|Qijin Song et.al.|[2611.36101](https://arxiv.org/abs/2611.36101)|**[link](https://github.com/IAAR-Shanghai/Awesome-AI-Memory)**|
+|**2026-11-30**|**MoMa-MO: LLM-Guided Mobile Manipulation Among Movable Obstacles with Attribute-Grounded Obstacle Memory**|Qijin Song et.al.|[2611.36101](https://arxiv.org/abs/2611.36101)|null|
 |**2026-11-30**|**GazeSplat: Binding Instantaneous Gaze to Persistent Object Instances for Out-of-View Mobile Manipulation**|Changyu Liu et.al.|[2611.36051](https://arxiv.org/abs/2611.36051)|**[link](https://github.com/RLCL-EIT/robotics_arxiv_daily)**|
 |**2026-11-25**|**FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation**|Yujia Zeng et.al.|[2611.34884](https://arxiv.org/abs/2611.34884)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 |**2026-11-27**|**Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution**|Yusen Feng et.al.|[2611.34655](https://arxiv.org/abs/2611.34655)|**[link](https://github.com/Vincentqyw/cv-arxiv-daily)**|
@@ -212,16 +212,16 @@ layout: default
 |**2026-11-20**|**A Learning-Enhanced Control Scheme for Aerial Manipulator Under Composite Disturbances**|Meng Wang et.al.|[2611.27048](https://arxiv.org/abs/2611.27048)|null|
 |**2026-11-01**|**Dual Path Following for an Aerial Manipulator Under State and Input Constraints via Transverse Feedback Linearization**|Hamza Tariq et.al.|[2611.01442](https://arxiv.org/abs/2611.01442)|null|
 |**2026-10-29**|**CAPTURER: A Dexterous Aerial Manipulator for Dynamic and Precise Grasping across Diverse Environments**|Meng Wang et.al.|[2610.39119](https://arxiv.org/abs/2610.39119)|null|
-|**2026-10-28**|**Embodied at Sea: Imitation Learning for Multi-Task Underwater Manipulation**|Greta Perez-Haiek et.al.|[2610.38199](https://arxiv.org/abs/2610.38199)|null|
-|**2026-10-25**|**Nonlinear Control of Aerial Manipulator**|Sandesh Thapa et.al.|[2610.34454](https://arxiv.org/abs/2610.34454)|**[link](https://github.com/Hondoni/Vision-Based-Impedance-Control-of-an-Aerial-Manipulator-Using-a-Nonlinear-Observer)**|
+|**2026-10-28**|**Embodied at Sea: Imitation Learning for Multi-Task Underwater Manipulation**|Greta Perez-Haiek et.al.|[2610.38199](https://arxiv.org/abs/2610.38199)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
+|**2026-10-25**|**Nonlinear Control of Aerial Manipulator**|Sandesh Thapa et.al.|[2610.34454](https://arxiv.org/abs/2610.34454)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-10-22**|**Adaptive Aerial Loco-Manipulation Policy Learning via LLM-Assisted Proactive Task Generation**|Jingyu Ru et.al.|[2610.30810](https://arxiv.org/abs/2610.30810)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-10-29**|**CALM: Decentralized Control of Cooperative Aerial Manipulation with Multi-Agent Reinforcement Learning**|Jiaxi Huo et.al.|[2610.18425](https://arxiv.org/abs/2610.18425)|null|
 |**2026-10-10**|**Shared-Control Teleoperation of Omnidirectional Aerial Robots for Continuous Valve Rotation**|Jinjie Li et.al.|[2610.14478](https://arxiv.org/abs/2610.14478)|null|
 |**2026-10-09**|**Cooperative Aerial Transportation of a Payload with a Sliding Cable Attachment**|Sebastian Tilaguy Lezama et.al.|[2610.13665](https://arxiv.org/abs/2610.13665)|null|
-|**2026-10-08**|**Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback**|Jaewoo Lee et.al.|[2610.12549](https://arxiv.org/abs/2610.12549)|null|
+|**2026-10-08**|**Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback**|Jaewoo Lee et.al.|[2610.12549](https://arxiv.org/abs/2610.12549)|**[link](https://github.com/visitworld123/Awesome-Robot-Use-Agent)**|
 |**2026-11-01**|**WasserMan: Benchmark for Underwater Manipulation Policy Learning**|Danil Belov et.al.|[2610.04536](https://arxiv.org/abs/2610.04536)|**[link](https://huggingface.co/models/dancher00/WasserMan-models)**|
-|**2026-09-30**|**Passive Stiffness Shaping in Cable-Suspended Aerial Manipulation via Movable Compliant Anchors**|Antonio Franchi et.al.|[2609.40102](https://arxiv.org/abs/2609.40102)|null|
-|**2026-09-30**|**From Local Whole-Body VLA Behaviors to Scene-Scale Aerial Manipulation**|Weixiang Guo et.al.|[2609.39670](https://arxiv.org/abs/2609.39670)|null|
+|**2026-09-30**|**Passive Stiffness Shaping in Cable-Suspended Aerial Manipulation via Movable Compliant Anchors**|Antonio Franchi et.al.|[2609.40102](https://arxiv.org/abs/2609.40102)|**[link](https://github.com/Blake-Jiang/ad-arxiv-daily)**|
+|**2026-09-30**|**From Local Whole-Body VLA Behaviors to Scene-Scale Aerial Manipulation**|Weixiang Guo et.al.|[2609.39670](https://arxiv.org/abs/2609.39670)|**[link](https://github.com/WuDuidi/Awesome-UAM-Papers)**|
 |**2026-09-29**|**Drone Soccer: Learning to Manipulate with Multicopter Downwash**|Neelay Joglekar et.al.|[2609.38588](https://arxiv.org/abs/2609.38588)|**[link](https://github.com/RLCL-EIT/robotics_arxiv_daily)**|
 |**2026-09-29**|**AeroManip-VLA: Scalable Vision-Language-Action Learning for Aerial Manipulation with RL-Generated Demonstrations**|Rui Huang et.al.|[2609.36915](https://arxiv.org/abs/2609.36915)|**[link](https://github.com/RuiHuangNUS/AeroManip-VLA)**|
 |**2026-09-28**|**QuadHand: A Compact Quadrotor Aerial Manipulator with MRC-SDF-Based Whole-Body Motion Planning**|Rui Jin et.al.|[2609.35094](https://arxiv.org/abs/2609.35094)|**[link](https://github.com/Blake-Jiang/ad-arxiv-daily)**|
