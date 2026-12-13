@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.12
+## Updated on 2026.12.13
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Staic Manipulation
@@ -143,23 +143,23 @@ layout: default
 |**2026-12-10**|**Modular Information Contracts for Robotic Construction Tasks**|Panagiotis Petropoulakis et.al.|[2612.16512](https://arxiv.org/abs/2612.16512)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
 |**2026-12-10**|**Informing the Base Policy with Manipulator State for Coordinated Quadrupedal Loco-Manipulation**|Siyuan Li et.al.|[2612.16279](https://arxiv.org/abs/2612.16279)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-12-10**|**Interactive Navigation for Open-Vocabulary Object Goals in Cluttered Environments**|Siyuan Li et.al.|[2612.16268](https://arxiv.org/abs/2612.16268)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
-|**2026-12-09**|**RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs**|Sungwoong Kim et.al.|[2612.14646](https://arxiv.org/abs/2612.14646)|**[link](https://github.com/HyperbolicCurve/Awesome-World-Action-Model)**|
+|**2026-12-09**|**RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs**|Sungwoong Kim et.al.|[2612.14646](https://arxiv.org/abs/2612.14646)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
 |**2026-12-09**|**MobileRUA: An Agent Framework for Household Mobile Manipulation**|Zetian Song et.al.|[2612.14377](https://arxiv.org/abs/2612.14377)|**[link](https://huggingface.co/datasets/MobileRUA/MobileRUA-Dataset)**|
 |**2026-12-08**|**EnRoute3D: Active 3D Exploration in Occluded Spaces with Mobile Manipulators**|Jiamei Ren et.al.|[2612.13083](https://arxiv.org/abs/2612.13083)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
-|**2026-12-07**|**CARIO: Coding Agents for Long-Horizon Mobile Manipulation**|Honglei Jin et.al.|[2612.10357](https://arxiv.org/abs/2612.10357)|**[link](https://github.com/OpenEnvision/Awesome-Multimodal-Agent)**|
-|**2026-12-04**|**Perception-Driven Control Barrier Functions via Geometric Interaction Decomposition**|Yiqing Fan et.al.|[2612.07820](https://arxiv.org/abs/2612.07820)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
+|**2026-12-07**|**CARIO: Coding Agents for Long-Horizon Mobile Manipulation**|Honglei Jin et.al.|[2612.10357](https://arxiv.org/abs/2612.10357)|null|
+|**2026-12-04**|**Perception-Driven Control Barrier Functions via Geometric Interaction Decomposition**|Yiqing Fan et.al.|[2612.07820](https://arxiv.org/abs/2612.07820)|null|
 |**2026-12-03**|**Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution**|Gyuree Kang et.al.|[2612.06597](https://arxiv.org/abs/2612.06597)|**[link](https://github.com/Ed1sonChen/DailyArxiv)**|
 |**2026-12-03**|**HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions**|Yeongjae Choi et.al.|[2612.05026](https://arxiv.org/abs/2612.05026)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 |**2026-12-02**|**Cog-WM LHMM: Long-Horizon Mobile Manipulation with Explicit Memory and Predictive Supervision**|Scout Shan et.al.|[2612.04008](https://arxiv.org/abs/2612.04008)|**[link](https://github.com/Iron-LYK/Awesome-Embodied-Memory)**|
 |**2026-12-02**|**ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation**|Lin Qian et.al.|[2612.03729](https://arxiv.org/abs/2612.03729)|**[link](https://huggingface.co/models/GammaRobotics/ActiveMoMa)**|
-|**2026-12-02**|**Rethinking Active Perception with Passive VLMs**|Sangoh Lee et.al.|[2612.03306](https://arxiv.org/abs/2612.03306)|null|
-|**2026-12-02**|**Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation**|Mengfan Liu et.al.|[2612.03218](https://arxiv.org/abs/2612.03218)|null|
-|**2026-12-02**|**ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation**|Aathman Tharmasanthiran et.al.|[2612.02981](https://arxiv.org/abs/2612.02981)|null|
-|**2026-12-07**|**GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots**|Egor Cherepanov et.al.|[2612.02290](https://arxiv.org/abs/2612.02290)|null|
+|**2026-12-02**|**Rethinking Active Perception with Passive VLMs**|Sangoh Lee et.al.|[2612.03306](https://arxiv.org/abs/2612.03306)|**[link](https://github.com/XueruiSu/Reproduce-DeepSeek-R1-Survey)**|
+|**2026-12-02**|**Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation**|Mengfan Liu et.al.|[2612.03218](https://arxiv.org/abs/2612.03218)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
+|**2026-12-02**|**ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation**|Aathman Tharmasanthiran et.al.|[2612.02981](https://arxiv.org/abs/2612.02981)|**[link](https://github.com/YanjieZe/awesome-agentic-robotics)**|
+|**2026-12-07**|**GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots**|Egor Cherepanov et.al.|[2612.02290](https://arxiv.org/abs/2612.02290)|**[link](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding)**|
 |**2026-12-01**|**How Should Robots Act? Evaluating Preference-Aligned Mobile Manipulation**|Xinshuai Song et.al.|[2612.02116](https://arxiv.org/abs/2612.02116)|**[link](https://huggingface.co/spaces/pamm-project/leaderboard)**|
 |**2026-12-01**|**SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching**|Guoying Sun et.al.|[2612.00997](https://arxiv.org/abs/2612.00997)|null|
-|**2026-12-01**|**Mixture of Policies: Routing Generalist, Specialist, and Self-Improving Policies for BEHAVIOR-1K 2026**|Wei Han et.al.|[2612.00939](https://arxiv.org/abs/2612.00939)|**[link](https://github.com/Blake-Jiang/ad-arxiv-daily)**|
-|**2026-12-01**|**FLINT: Finite-Time Heat-Flow Integration for Nonconvex Trajectory Optimization**|Ram Vasudevan et.al.|[2612.00757](https://arxiv.org/abs/2612.00757)|**[link](https://github.com/RLCL-EIT/robotics_arxiv_daily)**|
+|**2026-12-01**|**Mixture of Policies: Routing Generalist, Specialist, and Self-Improving Policies for BEHAVIOR-1K 2026**|Wei Han et.al.|[2612.00939](https://arxiv.org/abs/2612.00939)|null|
+|**2026-12-01**|**FLINT: Finite-Time Heat-Flow Integration for Nonconvex Trajectory Optimization**|Ram Vasudevan et.al.|[2612.00757](https://arxiv.org/abs/2612.00757)|null|
 |**2026-12-01**|**Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments**|Lixuan He et.al.|[2612.00657](https://arxiv.org/abs/2612.00657)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 |**2026-11-30**|**RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation**|Kun Song et.al.|[2611.41658](https://arxiv.org/abs/2611.41658)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 |**2026-11-30**|**MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation**|Georgii Volovikov et.al.|[2611.41642](https://arxiv.org/abs/2611.41642)|**[link](https://github.com/Vincentqyw/cv-arxiv-daily)**|
