@@ -2,28 +2,29 @@
 layout: default
 ---
 
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Staic Manipulation
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery**|Junyan Yan et.al.|[2612.18126](https://arxiv.org/abs/2612.18126)|**[link](https://github.com/ttylerzh/robotics_paper_daily)**|
 |**2026-12-09**|**Dataset as Policy: Generalizing Dexterity through Agentic Composition**|Jingliang Li et.al.|[2612.14378](https://arxiv.org/abs/2612.14378)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
-|**2026-12-09**|**Principal Policy Refinement**|Inkyu Jang et.al.|[2612.14365](https://arxiv.org/abs/2612.14365)|null|
-|**2026-12-04**|**Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation**|Mohsen Kaboli et.al.|[2612.13773](https://arxiv.org/abs/2612.13773)|null|
-|**2026-12-08**|**WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos**|Hok Wai Tsui et.al.|[2612.13359](https://arxiv.org/abs/2612.13359)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
+|**2026-12-09**|**Principal Policy Refinement**|Inkyu Jang et.al.|[2612.14365](https://arxiv.org/abs/2612.14365)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
+|**2026-12-04**|**Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation**|Mohsen Kaboli et.al.|[2612.13773](https://arxiv.org/abs/2612.13773)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
+|**2026-12-11**|**WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos**|Hok Wai Tsui et.al.|[2612.13359](https://arxiv.org/abs/2612.13359)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 |**2026-12-08**|**Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs**|Bihui Yin et.al.|[2612.12606](https://arxiv.org/abs/2612.12606)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
-|**2026-12-07**|**HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks**|Erxin Guo et.al.|[2612.11989](https://arxiv.org/abs/2612.11989)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
+|**2026-12-07**|**HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks**|Erxin Guo et.al.|[2612.11989](https://arxiv.org/abs/2612.11989)|**[link](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo)**|
 |**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Kuangji Zuo et.al.|[2612.11498](https://arxiv.org/abs/2612.11498)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
-|**2026-12-07**|**Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation**|Yihang Li et.al.|[2612.10615](https://arxiv.org/abs/2612.10615)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
-|**2026-12-07**|**AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases**|Yijie Liao et.al.|[2612.10606](https://arxiv.org/abs/2612.10606)|null|
-|**2026-12-07**|**Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove**|Alvin Zhu et.al.|[2612.10550](https://arxiv.org/abs/2612.10550)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
-|**2026-12-07**|**Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation**|Zhiyuan Xu et.al.|[2612.10228](https://arxiv.org/abs/2612.10228)|null|
+|**2026-12-07**|**Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation**|Yihang Li et.al.|[2612.10615](https://arxiv.org/abs/2612.10615)|**[link](https://github.com/linchangyi1/Awesome-Touch)**|
+|**2026-12-07**|**AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases**|Yijie Liao et.al.|[2612.10606](https://arxiv.org/abs/2612.10606)|**[link](https://github.com/YanjieZe/awesome-agentic-robotics)**|
+|**2026-12-07**|**Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove**|Alvin Zhu et.al.|[2612.10550](https://arxiv.org/abs/2612.10550)|**[link](https://github.com/linchangyi1/Awesome-Touch)**|
+|**2026-12-07**|**Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation**|Zhiyuan Xu et.al.|[2612.10228](https://arxiv.org/abs/2612.10228)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-12-07**|**MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects**|Haoyang He et.al.|[2612.10181](https://arxiv.org/abs/2612.10181)|null|
-|**2026-12-07**|**DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove**|Jaesung Lee et.al.|[2612.10136](https://arxiv.org/abs/2612.10136)|null|
+|**2026-12-07**|**DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove**|Jaesung Lee et.al.|[2612.10136](https://arxiv.org/abs/2612.10136)|**[link](https://github.com/linchangyi1/Awesome-Touch)**|
 |**2026-12-06**|**DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data**|Ruowen Zhao et.al.|[2612.09718](https://arxiv.org/abs/2612.09718)|**[link](https://huggingface.co/models/zzzrw/DexWAM)**|
-|**2026-12-06**|**SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control**|Chongyang Xu et.al.|[2612.09664](https://arxiv.org/abs/2612.09664)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
+|**2026-12-06**|**SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control**|Chongyang Xu et.al.|[2612.09664](https://arxiv.org/abs/2612.09664)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 |**2026-12-06**|**TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models**|Jianyi Zhou et.al.|[2612.09653](https://arxiv.org/abs/2612.09653)|**[link](https://huggingface.co/models/PHANES-AI/TouchWAM-Pretrain)**|
 |**2026-12-05**|**KIWI: An Adaptive Robot Policy with Key-Interval World Imagination**|Zeyang Bai et.al.|[2612.08995](https://arxiv.org/abs/2612.08995)|**[link](https://huggingface.co/models/Rvosuke/KIWI)**|
 |**2026-12-05**|**TopoDex: Topology-Structured Action Generation for Dexterous Vision-Language-Action Models**|Mengzhe Wang et.al.|[2612.08770](https://arxiv.org/abs/2612.08770)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
